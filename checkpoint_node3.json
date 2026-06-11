@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "orders": {
+    "ORD-1781178791548-B78Y": {
+      "orderId": "ORD-1781178791548-B78Y",
+      "productId": "NOTEBOOK-PRO",
+      "quantity": 1,
+      "customerId": "cliente_001",
+      "status": "CONFIRMED",
+      "createdAt": "2026-06-11T11:53:11.548Z",
+      "node": "1"
+    },
+    "ORD-1781178791889-U3OW": {
+      "orderId": "ORD-1781178791889-U3OW",
+      "productId": "SMARTPHONE-X",
+      "quantity": 2,
+      "customerId": "cliente_002",
+      "status": "CONFIRMED",
+      "createdAt": "2026-06-11T11:53:11.889Z",
+      "node": "1"
+    },
+    "ORD-1781178792201-WILP": {
+      "orderId": "ORD-1781178792201-WILP",
+      "productId": "HEADSET-GAMER",
+      "quantity": 1,
+      "customerId": "cliente_003",
+      "status": "CONFIRMED",
+      "createdAt": "2026-06-11T11:53:12.201Z",
+      "node": "1"
+    }
+  }
+}
